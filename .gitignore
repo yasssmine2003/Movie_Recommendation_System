@@ -1,0 +1,53 @@
+# Large files & ML Models / Data (similarity.pkl is ~639MB which exceeds GitHub limits and slows down uploads)
+*.pkl
+similarity.pkl
+movies_list.pkl
+*.zip
+frontend.zip
+
+# Datasets (uncomment if dataset.csv should not be tracked)
+# dataset.csv
+
+# Python / Pyache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+
+# Operating System & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp

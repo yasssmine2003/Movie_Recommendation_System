@@ -116,18 +116,6 @@ The app will launch automatically in your default web browser at `http://localho
    - Fetches the top 5 closest matches and retrieves their posters live via TMDB API.
 
 ---
-
-## 🔑 TMDB API Key
-
-The application retrieves poster images dynamically via TMDB REST API calls:
-```python
-https://api.themoviedb.org/3/movie/{movie_id}?api_key=YOUR_API_KEY
-```
-
-> **Note**: An API key is included for testing purposes. If you plan to deploy this app publicly, register for your own free API key at [The Movie Database (TMDB)](https://www.themoviedb.org/settings/api) and set it securely as an environment variable or via `st.secrets`.
-
----
-
 ## 🔮 Future Improvements
 
 - [ ] **Hybrid Recommendation System**: Combine content-based filtering with collaborative filtering (user ratings).
